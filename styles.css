@@ -164,7 +164,7 @@ footer a { color: white; }
 }
 .detail-photo { margin: 0; }
 .detail-photo img { width: 100%; height: 290px; object-fit: cover; border-radius: 4px; }
-.detail-photo figcaption, .media-credit { margin-top: .65rem; color: #454354; font-size: .86rem; }
+.detail-photo figcaption { margin-top: .65rem; color: #454354; font-size: .86rem; }
 .court-film { margin-top: 2.5rem; }
 .court-film video { display: block; width: 100%; height: auto; border-radius: 4px; background: #050315; }
 @media (max-width: 850px) {
